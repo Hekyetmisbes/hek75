@@ -37,7 +37,8 @@
     { title: "Player Record / CV", sub: "Education, experience, competencies and languages", type: "page", url: "/player/", keywords: ["player", "cv", "resume", "experience"] },
     { title: "Software Products", sub: "Native desktop software and developer utilities", type: "page", url: "/products/", keywords: ["products", "software", "rust", "tools"] },
     { title: "Multiplayer / Contact", sub: "Direct communication channels: Email, LinkedIn, GitHub", type: "page", url: "/contact/", keywords: ["contact", "email", "linkedin", "github"] },
-    { title: "Load Resume.pdf", sub: "Download or view official curriculum vitae", type: "page", url: "/assets/Resume.pdf", keywords: ["resume", "pdf", "cv", "download"] }
+    { title: "Load Resume.pdf", sub: "Download or view official curriculum vitae", type: "page", url: "/assets/Resume.pdf", keywords: ["resume", "pdf", "cv", "download"] },
+    { title: "Load Portfolio.pdf", sub: "15-slide visual portfolio deck (PDF)", type: "page", url: "/assets/Portfolio.pdf", keywords: ["portfolio", "deck", "slides", "pdf", "download", "meddah", "tickra"] }
   ];
 
   function safeMath(q) {

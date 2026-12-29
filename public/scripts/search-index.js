@@ -124,6 +124,20 @@ const SITE_INDEX = [
     url: "/contact/",
     description: "Multiplayer co-op & contact channels: Email, LinkedIn, GitHub, Instagram.",
     keywords: ["multiplayer", "contact", "coop", "email", "linkedin", "github", "instagram", "message", "comms"]
+  },
+  {
+    title: "Load Portfolio.pdf",
+    type: "page",
+    url: "/assets/Portfolio.pdf",
+    description: "15-slide Computer Engineering & Game Development visual portfolio deck (PDF).",
+    keywords: ["portfolio", "deck", "slides", "pdf", "download", "meddah", "tickra", "fiction ai", "presentation"]
+  },
+  {
+    title: "Load Resume.pdf",
+    type: "page",
+    url: "/assets/Resume.pdf",
+    description: "Download or view official curriculum vitae (PDF).",
+    keywords: ["resume", "pdf", "cv", "download"]
   }
 ];
 
