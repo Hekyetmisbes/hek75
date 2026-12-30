@@ -723,6 +723,117 @@ button, input {
   padding: 22px;
   text-align: center;
   background: radial-gradient(circle, #173d1b, #061008 67%);
+  display: flex;
+  flex-direction: column;
+}
+
+.dossier-section {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line);
+  text-align: left;
+}
+
+.dossier-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--green);
+}
+
+.dossier-heading .code {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.dossier-stats {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.dossier-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 8px;
+  border: 1px solid rgba(40, 84, 45, 0.55);
+  background: rgba(2, 10, 4, 0.55);
+  font-size: 11px;
+}
+
+.dossier-stat-row dt {
+  color: var(--muted2);
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  flex-shrink: 0;
+}
+
+.dossier-stat-row dd {
+  margin: 0;
+  color: #a6cfa9;
+  font-weight: 700;
+  text-align: right;
+  word-break: break-word;
+}
+
+.dossier-status-online {
+  color: var(--green) !important;
+  text-shadow: 0 0 6px rgba(125, 255, 133, 0.45);
+}
+
+.dossier-links {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.dossier-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid rgba(40, 84, 45, 0.65);
+  background: rgba(2, 10, 4, 0.55);
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.dossier-link:hover {
+  border-color: var(--green);
+  background: rgba(125, 255, 133, 0.08);
+  transform: translateX(3px);
+}
+
+.dossier-link.yellow:hover {
+  border-color: var(--yellow);
+  background: rgba(255, 230, 109, 0.08);
+}
+
+.dossier-link.blue:hover {
+  border-color: var(--blue);
+  background: rgba(130, 199, 255, 0.08);
+}
+
+.dossier-link-label {
+  font-size: 9.5px;
+  letter-spacing: 1.5px;
+  color: var(--muted2);
+  font-weight: 700;
+}
+
+.dossier-link-value {
+  font-size: 11px;
+  font-weight: 700;
+  word-break: break-all;
+  line-height: 1.35;
 }
 
 .avatar {

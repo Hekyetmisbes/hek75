@@ -3,6 +3,7 @@
 // HEK75 ARCADE OS — Personnel Database / Player Record / CV.
 
 import Layout from '../layouts/Layout.astro';
+import { GAMES_LIST } from '../data/games';
 
 const profilePageSchema = [
   {
@@ -77,12 +78,82 @@ const profilePageSchema = [
         <span class="tag">TR / EN</span>
       </div>
       <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px; align-items: center;">
-        <a class="btn yellow" href="/assets/Resume.pdf" target="_blank" rel="noopener" style="width: 100%; max-width: 210px;">
+        <a class="btn yellow" href="/assets/Resume.pdf" target="_blank" rel="noopener" style="width: 100%; max-width: 220px;">
           OPEN RESUME.PDF ↗
         </a>
-        <a class="btn" href="/assets/Portfolio.pdf" target="_blank" rel="noopener" style="width: 100%; max-width: 210px;">
+        <a class="btn" href="/assets/Portfolio.pdf" target="_blank" rel="noopener" style="width: 100%; max-width: 220px;">
           OPEN PORTFOLIO.PDF ↗
         </a>
+      </div>
+
+      <!-- Quick Stats / Status -->
+      <div class="dossier-section">
+        <div class="dossier-heading">
+          <span>[ PLAYER STATS ]</span>
+          <span class="code">SYS.INFO</span>
+        </div>
+        <dl class="dossier-stats">
+          <div class="dossier-stat-row">
+            <dt>STATUS</dt>
+            <dd class="dossier-status-online">● OPEN TO ROLES</dd>
+          </div>
+          <div class="dossier-stat-row">
+            <dt>M.SC. GPA</dt>
+            <dd>3.81 / 4.00</dd>
+          </div>
+          <div class="dossier-stat-row">
+            <dt>CATALOG</dt>
+            <dd>{String(GAMES_LIST.length).padStart(2, '0')} GAMES · 02 APPS</dd>
+          </div>
+          <div class="dossier-stat-row">
+            <dt>FOCUS</dt>
+            <dd>UNITY · UE5 · C#/C++</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Language Modules -->
+      <div class="dossier-section">
+        <div class="dossier-heading">
+          <span>[ LANGUAGES ]</span>
+          <span class="code">LANG.SYS</span>
+        </div>
+        <dl class="dossier-stats">
+          <div class="dossier-stat-row">
+            <dt>TURKISH</dt>
+            <dd>Native / Bilingual</dd>
+          </div>
+          <div class="dossier-stat-row">
+            <dt>ENGLISH</dt>
+            <dd>B2+ Professional</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Transmission Channels -->
+      <div class="dossier-section">
+        <div class="dossier-heading">
+          <span>[ TRANSMISSION ]</span>
+          <span class="code">COMMS</span>
+        </div>
+        <nav class="dossier-links" aria-label="Direct contact channels">
+          <a class="dossier-link yellow" href="mailto:harunemrecankarabag@gmail.com">
+            <span class="dossier-link-label">EMAIL</span>
+            <span class="dossier-link-value">harunemrecankarabag@gmail.com ↗</span>
+          </a>
+          <a class="dossier-link blue" href="https://www.linkedin.com/in/harunemrecankarabag/" target="_blank" rel="noopener">
+            <span class="dossier-link-label">LINKEDIN</span>
+            <span class="dossier-link-value">in/harunemrecankarabag ↗</span>
+          </a>
+          <a class="dossier-link green" href="https://github.com/Hekyetmisbes" target="_blank" rel="noopener">
+            <span class="dossier-link-label">GITHUB</span>
+            <span class="dossier-link-value">github.com/Hekyetmisbes ↗</span>
+          </a>
+          <a class="dossier-link muted" href="https://www.instagram.com/hekyetmisbes/" target="_blank" rel="noopener">
+            <span class="dossier-link-label">INSTAGRAM</span>
+            <span class="dossier-link-value">@hekyetmisbes ↗</span>
+          </a>
+        </nav>
       </div>
     </aside>
 
@@ -291,40 +362,6 @@ const profilePageSchema = [
     <div class="cert">
       <b>Hypercasual Fundamentals</b>
       <span>BTK Akademi // JAN 2023</span>
-    </div>
-  </div>
-
-  <!-- Language Modules -->
-  <div class="section-head" style="margin-top: 28px;">
-    <h2>[ LANGUAGE MODULES ]</h2>
-    <span class="code">COMMS.SYS</span>
-  </div>
-  <div class="content-grid">
-    <div class="panel">
-      <h3>TURKISH</h3>
-      <p>Native / bilingual proficiency.</p>
-    </div>
-    <div class="panel">
-      <h3>ENGLISH</h3>
-      <p>B2+ written and spoken · Professional working proficiency.</p>
-    </div>
-  </div>
-
-  <!-- Transmission Channels / Contact -->
-  <div class="section-head" style="margin-top: 28px;">
-    <h2>[ TRANSMISSION CHANNELS ]</h2>
-    <span class="code">CONTACT.LINK</span>
-  </div>
-  <div class="content-grid">
-    <div class="panel">
-      <h3>DIRECT COMMS</h3>
-      <p>Email: <a href="mailto:harunemrecankarabag@gmail.com" class="yellow" style="text-decoration: underline; word-break: break-all;">harunemrecankarabag@gmail.com</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/harunemrecankarabag/" target="_blank" rel="noopener" class="blue" style="text-decoration: underline; word-break: break-all;">in/harunemrecankarabag</a></p>
-    </div>
-    <div class="panel">
-      <h3>CODE & SOCIAL</h3>
-      <p>GitHub: <a href="https://github.com/Hekyetmisbes" target="_blank" rel="noopener" class="green" style="text-decoration: underline; word-break: break-all;">github.com/Hekyetmisbes</a></p>
-      <p>Instagram: <a href="https://www.instagram.com/hekyetmisbes/" target="_blank" rel="noopener" class="muted" style="text-decoration: underline; word-break: break-all;">@hekyetmisbes</a></p>
     </div>
   </div>
 </Layout>
