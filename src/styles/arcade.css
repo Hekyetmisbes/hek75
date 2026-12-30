@@ -454,12 +454,29 @@ button, input {
   background: #061008;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.game-tile:hover {
-  border-color: var(--green2);
+.game-tile:hover,
+.game-tile:focus-within {
+  border-color: var(--green);
   transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(125, 255, 133, 0.12);
+}
+
+.game-tile:hover .card-stretch-link {
+  background: var(--green);
+  color: #031005;
+  border-color: var(--green);
+  box-shadow: 0 0 12px rgba(125, 255, 133, 0.4);
+}
+
+.card-stretch-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
 }
 
 .cover {
@@ -2351,10 +2368,24 @@ summary:focus-visible {
 
 /* Multi-Product Catalog & CloseMeet Lite Simulator */
 .product-card {
-  transition: border-color 0.2s ease;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
-.product-card:hover {
-  border-color: var(--green2);
+.product-card:hover,
+.product-card:focus-within {
+  border-color: var(--green);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(125, 255, 133, 0.12);
+}
+.product-card:hover:not(:has(.product-actions a:not(.card-stretch-link):hover)) .card-stretch-link {
+  background: var(--green);
+  color: #031005;
+  border-color: var(--green);
+  box-shadow: 0 0 12px rgba(125, 255, 133, 0.4);
+}
+.product-actions a:not(.card-stretch-link) {
+  position: relative;
+  z-index: 2;
 }
 .product-card + .product-card {
   margin-top: 24px;
